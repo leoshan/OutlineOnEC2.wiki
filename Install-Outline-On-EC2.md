@@ -14,5 +14,7 @@ What we did to get it working was:
 SSH in as user "unbuntu"
 curl -sS https://get.docker.com/ | sudo sh
 sudo usermod -aG docker $USER
+
+
 3、Reboot machine, then SSH again and run:
 wget -qO- https://raw.githubusercontent.com/Jigsaw-Code/outline-server/master/src/server_manager/install_scripts/install_server.sh | sudo bash
